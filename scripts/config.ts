@@ -1,0 +1,2 @@
+export const listeMots: string[] = ["Cachalot", "Pétunia", "Serviette"] //export en TS pour accès
+export const listePhrases: string[] = ["Pas de panique !", "La vie, l'univers et le reste", "Merci pour le poisson"]
